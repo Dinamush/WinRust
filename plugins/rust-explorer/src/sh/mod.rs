@@ -10,6 +10,7 @@ mod fileop;
 mod copy_sink;
 mod rename_sink;
 mod clip;
+mod idlist;
 mod decode;
 mod pad;
 mod later;
